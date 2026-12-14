@@ -1,0 +1,11 @@
+MARCADOR PADEL - proyecto Android
+
+1. En github.com: botón "+" > New repository > nombre "marcador-padel" > Create repository.
+2. Pulsa "uploading an existing file", descomprime este zip y arrastra TODO su contenido
+   (incluida la carpeta oculta .github). Pulsa Commit changes.
+3. Pestaña Actions: espera ~5 min a que salga el tilde verde "Build APK".
+4. Entra en esa ejecución > abajo, "Artifacts" > marcador-padel-apk. Descarga el zip, extrae app-debug.apk e instálalo.
+   (Android pedirá permitir instalar apps de origen desconocido.)
+
+Si la carpeta .github no se sube: Add file > Create new file, nombre ".github/workflows/build.yml"
+y pega el contenido del archivo build.yml de este zip.
